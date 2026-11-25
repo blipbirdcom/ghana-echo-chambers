@@ -1,0 +1,110 @@
+{
+  "2020": {
+    "nodes": 103922,
+    "edges": 205231,
+    "louvain": {
+      "communities": 487,
+      "Q": 0.5641,
+      "labels": {
+        "NPP-aligned": 374,
+        "Mixed": 64,
+        "NDC-aligned": 49
+      },
+      "disconnected_communities": 0
+    },
+    "leiden": {
+      "communities": 487,
+      "Q": 0.5735,
+      "labels": {
+        "NPP-aligned": 344,
+        "Mixed": 95,
+        "NDC-aligned": 48
+      }
+    },
+    "agreement": {
+      "NMI": 0.7457,
+      "ARI": 0.7963
+    },
+    "largest_louvain_communities": [
+      {
+        "louvain_size": 29798,
+        "best_leiden_size": 28136,
+        "jaccard": 0.8859
+      },
+      {
+        "louvain_size": 19869,
+        "best_leiden_size": 19044,
+        "jaccard": 0.7542
+      },
+      {
+        "louvain_size": 3692,
+        "best_leiden_size": 3474,
+        "jaccard": 0.7152
+      },
+      {
+        "louvain_size": 3483,
+        "best_leiden_size": 2290,
+        "jaccard": 0.4382
+      },
+      {
+        "louvain_size": 3346,
+        "best_leiden_size": 3240,
+        "jaccard": 0.615
+      }
+    ]
+  },
+  "2024": {
+    "nodes": 3846,
+    "edges": 4885,
+    "louvain": {
+      "communities": 290,
+      "Q": 0.8184,
+      "labels": {
+        "Mixed": 181,
+        "NPP-aligned": 51,
+        "NDC-aligned": 58
+      },
+      "disconnected_communities": 1
+    },
+    "leiden": {
+      "communities": 292,
+      "Q": 0.8236,
+      "labels": {
+        "Mixed": 181,
+        "NPP-aligned": 52,
+        "NDC-aligned": 59
+      }
+    },
+    "agreement": {
+      "NMI": 0.9382,
+      "ARI": 0.8572
+    },
+    "largest_louvain_communities": [
+      {
+        "louvain_size": 464,
+        "best_leiden_size": 476,
+        "jaccard": 0.8614
+      },
+      {
+        "louvain_size": 423,
+        "best_leiden_size": 428,
+        "jaccard": 0.921
+      },
+      {
+        "louvain_size": 305,
+        "best_leiden_size": 223,
+        "jaccard": 0.6196
+      },
+      {
+        "louvain_size": 265,
+        "best_leiden_size": 259,
+        "jaccard": 0.9625
+      },
+      {
+        "louvain_size": 219,
+        "best_leiden_size": 202,
+        "jaccard": 0.8964
+      }
+    ]
+  }
+}

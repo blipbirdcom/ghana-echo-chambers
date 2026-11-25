@@ -1,0 +1,9 @@
+*.csv
+*.json
+!data/*.csv
+!data/*.json
+accounts.*
+cookies*
+.env
+.venv/
+__pycache__/

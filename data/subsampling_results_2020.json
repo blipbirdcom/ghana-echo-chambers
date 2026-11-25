@@ -1,0 +1,721 @@
+{
+  "summary": {
+    "iterations": 100,
+    "subsample_size": 14030,
+    "base_seed": 42,
+    "full_2020_Q_recomputed": 0.5651,
+    "full_2020_Q_published": 0.5641,
+    "subsampled_2020_Q_mean": 0.5888,
+    "subsampled_2020_Q_std": 0.0019,
+    "subsampled_2020_Q_min": 0.5849,
+    "subsampled_2020_Q_max": 0.5942,
+    "subsampled_2020_Q_median": 0.5886,
+    "subsampled_2020_Q_ci95_low": 0.5856,
+    "subsampled_2020_Q_ci95_high": 0.5926,
+    "reference_2024_Q": 0.8187,
+    "gap_2024_minus_subsampled_mean": 0.2299,
+    "verdict": "2024 Q lies ABOVE the 95% CI of subsampled-2020 Q. The increase is NOT explained by size alone: evidence of genuine structural hardening between 2020 and 2024."
+  },
+  "iterations_detail": [
+    {
+      "iteration": 0,
+      "Q": 0.5915548113406657,
+      "communities": 258,
+      "nodes": 17201,
+      "edges": 28925
+    },
+    {
+      "iteration": 1,
+      "Q": 0.5888600982863276,
+      "communities": 266,
+      "nodes": 17188,
+      "edges": 28858
+    },
+    {
+      "iteration": 2,
+      "Q": 0.5907226131053417,
+      "communities": 234,
+      "nodes": 17157,
+      "edges": 28759
+    },
+    {
+      "iteration": 3,
+      "Q": 0.5895198804005822,
+      "communities": 256,
+      "nodes": 17208,
+      "edges": 28756
+    },
+    {
+      "iteration": 4,
+      "Q": 0.5887123728825027,
+      "communities": 276,
+      "nodes": 17185,
+      "edges": 28766
+    },
+    {
+      "iteration": 5,
+      "Q": 0.5924889816596414,
+      "communities": 270,
+      "nodes": 17268,
+      "edges": 29380
+    },
+    {
+      "iteration": 6,
+      "Q": 0.588682589185681,
+      "communities": 284,
+      "nodes": 17132,
+      "edges": 28709
+    },
+    {
+      "iteration": 7,
+      "Q": 0.592790803181456,
+      "communities": 258,
+      "nodes": 17252,
+      "edges": 28918
+    },
+    {
+      "iteration": 8,
+      "Q": 0.5883328996334481,
+      "communities": 288,
+      "nodes": 17222,
+      "edges": 29050
+    },
+    {
+      "iteration": 9,
+      "Q": 0.5875563455735834,
+      "communities": 266,
+      "nodes": 17220,
+      "edges": 28919
+    },
+    {
+      "iteration": 10,
+      "Q": 0.5899973357206144,
+      "communities": 251,
+      "nodes": 17162,
+      "edges": 28915
+    },
+    {
+      "iteration": 11,
+      "Q": 0.5848772520112119,
+      "communities": 277,
+      "nodes": 17185,
+      "edges": 28879
+    },
+    {
+      "iteration": 12,
+      "Q": 0.5895901927129987,
+      "communities": 260,
+      "nodes": 17208,
+      "edges": 29192
+    },
+    {
+      "iteration": 13,
+      "Q": 0.5854070662367904,
+      "communities": 262,
+      "nodes": 17196,
+      "edges": 29038
+    },
+    {
+      "iteration": 14,
+      "Q": 0.5870011871275127,
+      "communities": 273,
+      "nodes": 17315,
+      "edges": 29294
+    },
+    {
+      "iteration": 15,
+      "Q": 0.5900559500369916,
+      "communities": 266,
+      "nodes": 17308,
+      "edges": 29090
+    },
+    {
+      "iteration": 16,
+      "Q": 0.5883004525792748,
+      "communities": 240,
+      "nodes": 17159,
+      "edges": 28848
+    },
+    {
+      "iteration": 17,
+      "Q": 0.586656360541929,
+      "communities": 267,
+      "nodes": 17185,
+      "edges": 28994
+    },
+    {
+      "iteration": 18,
+      "Q": 0.5908829279405121,
+      "communities": 290,
+      "nodes": 17259,
+      "edges": 28990
+    },
+    {
+      "iteration": 19,
+      "Q": 0.5874679250245958,
+      "communities": 277,
+      "nodes": 17265,
+      "edges": 29141
+    },
+    {
+      "iteration": 20,
+      "Q": 0.5895458155164051,
+      "communities": 283,
+      "nodes": 17263,
+      "edges": 29015
+    },
+    {
+      "iteration": 21,
+      "Q": 0.5881949849380843,
+      "communities": 270,
+      "nodes": 17238,
+      "edges": 28841
+    },
+    {
+      "iteration": 22,
+      "Q": 0.5904233032567193,
+      "communities": 270,
+      "nodes": 17174,
+      "edges": 28981
+    },
+    {
+      "iteration": 23,
+      "Q": 0.5870282980639635,
+      "communities": 245,
+      "nodes": 17234,
+      "edges": 28900
+    },
+    {
+      "iteration": 24,
+      "Q": 0.5911682855746219,
+      "communities": 244,
+      "nodes": 17244,
+      "edges": 28860
+    },
+    {
+      "iteration": 25,
+      "Q": 0.5867753944070282,
+      "communities": 250,
+      "nodes": 17151,
+      "edges": 28775
+    },
+    {
+      "iteration": 26,
+      "Q": 0.5887427167192619,
+      "communities": 257,
+      "nodes": 17200,
+      "edges": 28845
+    },
+    {
+      "iteration": 27,
+      "Q": 0.588014184900061,
+      "communities": 239,
+      "nodes": 17215,
+      "edges": 29086
+    },
+    {
+      "iteration": 28,
+      "Q": 0.587670093016755,
+      "communities": 248,
+      "nodes": 17222,
+      "edges": 29021
+    },
+    {
+      "iteration": 29,
+      "Q": 0.5932372733397494,
+      "communities": 268,
+      "nodes": 17248,
+      "edges": 29011
+    },
+    {
+      "iteration": 30,
+      "Q": 0.5883253485308108,
+      "communities": 257,
+      "nodes": 17240,
+      "edges": 28979
+    },
+    {
+      "iteration": 31,
+      "Q": 0.5868770205643217,
+      "communities": 249,
+      "nodes": 17144,
+      "edges": 28895
+    },
+    {
+      "iteration": 32,
+      "Q": 0.5868910576993976,
+      "communities": 242,
+      "nodes": 17175,
+      "edges": 28922
+    },
+    {
+      "iteration": 33,
+      "Q": 0.5883382396007354,
+      "communities": 247,
+      "nodes": 17192,
+      "edges": 29139
+    },
+    {
+      "iteration": 34,
+      "Q": 0.5881831176674025,
+      "communities": 250,
+      "nodes": 17119,
+      "edges": 28988
+    },
+    {
+      "iteration": 35,
+      "Q": 0.5860809904094579,
+      "communities": 264,
+      "nodes": 17248,
+      "edges": 29041
+    },
+    {
+      "iteration": 36,
+      "Q": 0.5895511569584424,
+      "communities": 266,
+      "nodes": 17323,
+      "edges": 28921
+    },
+    {
+      "iteration": 37,
+      "Q": 0.5866549645989574,
+      "communities": 263,
+      "nodes": 17104,
+      "edges": 28690
+    },
+    {
+      "iteration": 38,
+      "Q": 0.5901998938648613,
+      "communities": 262,
+      "nodes": 17328,
+      "edges": 29386
+    },
+    {
+      "iteration": 39,
+      "Q": 0.5861442625968699,
+      "communities": 261,
+      "nodes": 17228,
+      "edges": 29144
+    },
+    {
+      "iteration": 40,
+      "Q": 0.5874763119096101,
+      "communities": 264,
+      "nodes": 17208,
+      "edges": 28896
+    },
+    {
+      "iteration": 41,
+      "Q": 0.5911159185757558,
+      "communities": 232,
+      "nodes": 17198,
+      "edges": 28799
+    },
+    {
+      "iteration": 42,
+      "Q": 0.5856029703319189,
+      "communities": 266,
+      "nodes": 17303,
+      "edges": 29233
+    },
+    {
+      "iteration": 43,
+      "Q": 0.5865889114943369,
+      "communities": 256,
+      "nodes": 17241,
+      "edges": 29013
+    },
+    {
+      "iteration": 44,
+      "Q": 0.5893124806152303,
+      "communities": 309,
+      "nodes": 17359,
+      "edges": 28964
+    },
+    {
+      "iteration": 45,
+      "Q": 0.5888496624761854,
+      "communities": 258,
+      "nodes": 17335,
+      "edges": 29463
+    },
+    {
+      "iteration": 46,
+      "Q": 0.5907641327573484,
+      "communities": 258,
+      "nodes": 17252,
+      "edges": 28982
+    },
+    {
+      "iteration": 47,
+      "Q": 0.5875275135342625,
+      "communities": 247,
+      "nodes": 17249,
+      "edges": 29013
+    },
+    {
+      "iteration": 48,
+      "Q": 0.5903271609540605,
+      "communities": 252,
+      "nodes": 17303,
+      "edges": 28915
+    },
+    {
+      "iteration": 49,
+      "Q": 0.5889726462480465,
+      "communities": 285,
+      "nodes": 17238,
+      "edges": 28913
+    },
+    {
+      "iteration": 50,
+      "Q": 0.5885740898559624,
+      "communities": 283,
+      "nodes": 17272,
+      "edges": 29063
+    },
+    {
+      "iteration": 51,
+      "Q": 0.5876268962552906,
+      "communities": 284,
+      "nodes": 17287,
+      "edges": 28946
+    },
+    {
+      "iteration": 52,
+      "Q": 0.5875877387005995,
+      "communities": 240,
+      "nodes": 17140,
+      "edges": 29003
+    },
+    {
+      "iteration": 53,
+      "Q": 0.5886621506437225,
+      "communities": 253,
+      "nodes": 17174,
+      "edges": 28871
+    },
+    {
+      "iteration": 54,
+      "Q": 0.5886606687558231,
+      "communities": 276,
+      "nodes": 17206,
+      "edges": 28944
+    },
+    {
+      "iteration": 55,
+      "Q": 0.5883271485905438,
+      "communities": 270,
+      "nodes": 17177,
+      "edges": 29134
+    },
+    {
+      "iteration": 56,
+      "Q": 0.5908767013411624,
+      "communities": 257,
+      "nodes": 17293,
+      "edges": 29275
+    },
+    {
+      "iteration": 57,
+      "Q": 0.5885956858884516,
+      "communities": 263,
+      "nodes": 17098,
+      "edges": 28695
+    },
+    {
+      "iteration": 58,
+      "Q": 0.5895564406474595,
+      "communities": 274,
+      "nodes": 17200,
+      "edges": 29066
+    },
+    {
+      "iteration": 59,
+      "Q": 0.5867585653064155,
+      "communities": 280,
+      "nodes": 17233,
+      "edges": 29144
+    },
+    {
+      "iteration": 60,
+      "Q": 0.5889562636923059,
+      "communities": 224,
+      "nodes": 17135,
+      "edges": 28836
+    },
+    {
+      "iteration": 61,
+      "Q": 0.5917214801767006,
+      "communities": 271,
+      "nodes": 17199,
+      "edges": 29226
+    },
+    {
+      "iteration": 62,
+      "Q": 0.5902294052469895,
+      "communities": 255,
+      "nodes": 17236,
+      "edges": 29067
+    },
+    {
+      "iteration": 63,
+      "Q": 0.5904060739752133,
+      "communities": 239,
+      "nodes": 17261,
+      "edges": 29162
+    },
+    {
+      "iteration": 64,
+      "Q": 0.5872899697328465,
+      "communities": 275,
+      "nodes": 17220,
+      "edges": 28922
+    },
+    {
+      "iteration": 65,
+      "Q": 0.5873733349483694,
+      "communities": 262,
+      "nodes": 17181,
+      "edges": 28964
+    },
+    {
+      "iteration": 66,
+      "Q": 0.5871155995625192,
+      "communities": 261,
+      "nodes": 17298,
+      "edges": 29400
+    },
+    {
+      "iteration": 67,
+      "Q": 0.5869953706538534,
+      "communities": 253,
+      "nodes": 17307,
+      "edges": 29063
+    },
+    {
+      "iteration": 68,
+      "Q": 0.5885706221128507,
+      "communities": 253,
+      "nodes": 17078,
+      "edges": 28871
+    },
+    {
+      "iteration": 69,
+      "Q": 0.591853409757263,
+      "communities": 260,
+      "nodes": 17189,
+      "edges": 29004
+    },
+    {
+      "iteration": 70,
+      "Q": 0.5855736856499884,
+      "communities": 277,
+      "nodes": 17251,
+      "edges": 29000
+    },
+    {
+      "iteration": 71,
+      "Q": 0.5873679799810546,
+      "communities": 278,
+      "nodes": 17200,
+      "edges": 29008
+    },
+    {
+      "iteration": 72,
+      "Q": 0.594178491687837,
+      "communities": 268,
+      "nodes": 17307,
+      "edges": 28990
+    },
+    {
+      "iteration": 73,
+      "Q": 0.5881094573219671,
+      "communities": 256,
+      "nodes": 17268,
+      "edges": 29095
+    },
+    {
+      "iteration": 74,
+      "Q": 0.5875903241676255,
+      "communities": 260,
+      "nodes": 17142,
+      "edges": 29005
+    },
+    {
+      "iteration": 75,
+      "Q": 0.587985360519297,
+      "communities": 259,
+      "nodes": 17116,
+      "edges": 28848
+    },
+    {
+      "iteration": 76,
+      "Q": 0.5918730457418009,
+      "communities": 258,
+      "nodes": 17321,
+      "edges": 29248
+    },
+    {
+      "iteration": 77,
+      "Q": 0.5873735526075128,
+      "communities": 260,
+      "nodes": 17126,
+      "edges": 29187
+    },
+    {
+      "iteration": 78,
+      "Q": 0.5867478421286534,
+      "communities": 264,
+      "nodes": 17128,
+      "edges": 28583
+    },
+    {
+      "iteration": 79,
+      "Q": 0.5883522448877956,
+      "communities": 268,
+      "nodes": 17195,
+      "edges": 28904
+    },
+    {
+      "iteration": 80,
+      "Q": 0.5879303143086232,
+      "communities": 267,
+      "nodes": 17248,
+      "edges": 29265
+    },
+    {
+      "iteration": 81,
+      "Q": 0.5889582609712346,
+      "communities": 270,
+      "nodes": 17245,
+      "edges": 29050
+    },
+    {
+      "iteration": 82,
+      "Q": 0.5887360117343993,
+      "communities": 240,
+      "nodes": 17244,
+      "edges": 29160
+    },
+    {
+      "iteration": 83,
+      "Q": 0.5895402796563609,
+      "communities": 271,
+      "nodes": 17211,
+      "edges": 28898
+    },
+    {
+      "iteration": 84,
+      "Q": 0.5914653628323857,
+      "communities": 292,
+      "nodes": 17240,
+      "edges": 28820
+    },
+    {
+      "iteration": 85,
+      "Q": 0.587011316918198,
+      "communities": 256,
+      "nodes": 17252,
+      "edges": 29100
+    },
+    {
+      "iteration": 86,
+      "Q": 0.5908820105306263,
+      "communities": 286,
+      "nodes": 17292,
+      "edges": 29202
+    },
+    {
+      "iteration": 87,
+      "Q": 0.5878267441286396,
+      "communities": 253,
+      "nodes": 17086,
+      "edges": 28841
+    },
+    {
+      "iteration": 88,
+      "Q": 0.5908439060822781,
+      "communities": 242,
+      "nodes": 17307,
+      "edges": 29164
+    },
+    {
+      "iteration": 89,
+      "Q": 0.5892733815543881,
+      "communities": 250,
+      "nodes": 17225,
+      "edges": 29012
+    },
+    {
+      "iteration": 90,
+      "Q": 0.5881558530932414,
+      "communities": 254,
+      "nodes": 17257,
+      "edges": 29230
+    },
+    {
+      "iteration": 91,
+      "Q": 0.5917985576353811,
+      "communities": 263,
+      "nodes": 17180,
+      "edges": 28703
+    },
+    {
+      "iteration": 92,
+      "Q": 0.5901702233738358,
+      "communities": 244,
+      "nodes": 17175,
+      "edges": 28926
+    },
+    {
+      "iteration": 93,
+      "Q": 0.5876378257060784,
+      "communities": 246,
+      "nodes": 17190,
+      "edges": 28972
+    },
+    {
+      "iteration": 94,
+      "Q": 0.5878609337693405,
+      "communities": 257,
+      "nodes": 17219,
+      "edges": 29368
+    },
+    {
+      "iteration": 95,
+      "Q": 0.5862875814079204,
+      "communities": 266,
+      "nodes": 17250,
+      "edges": 29192
+    },
+    {
+      "iteration": 96,
+      "Q": 0.5906980237665835,
+      "communities": 234,
+      "nodes": 17164,
+      "edges": 28887
+    },
+    {
+      "iteration": 97,
+      "Q": 0.5873826814441785,
+      "communities": 269,
+      "nodes": 17202,
+      "edges": 28981
+    },
+    {
+      "iteration": 98,
+      "Q": 0.5907984756574195,
+      "communities": 251,
+      "nodes": 17188,
+      "edges": 29033
+    },
+    {
+      "iteration": 99,
+      "Q": 0.5890200748496858,
+      "communities": 277,
+      "nodes": 17201,
+      "edges": 28983
+    }
+  ]
+}
