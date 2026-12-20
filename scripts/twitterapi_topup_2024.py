@@ -138,7 +138,7 @@ def main():
 
     tweets, seen_ids, _ = load_existing_corpus()
     start_count = len(seen_ids)
-    new_added = returned = 0
+    new_added = returned = billable = 0
 
     print(f"[plan] Up to {args.max_new:,} new ids. Estimated rate: ${rate:.2f}/1,000 returned posts.")
     print(f"[plan] Window: {START_DATE} .. {END_DATE} across {len(HASHTAGS)} hashtags.\n")
@@ -160,6 +160,8 @@ def main():
                 partial = stop = True
                 break
             page_tweets, cursor, has_next = parse_tweets(payload)
+            # Each successful Blipbird search costs at least one result.
+            billable += max(1, len(page_tweets)) if url.startswith("https://api.blipbird.com/") else len(page_tweets)
             if not page_tweets:
                 break
 
@@ -178,7 +180,7 @@ def main():
                     break
 
             print(f"       page {page+1}: +{page_new} new "
-                  f"(total new: {new_added:,}, est. cost ${returned/1000*rate:.4f})")
+                  f"(total new: {new_added:,}, est. cost ${billable/1000*rate:.4f})")
 
             if stop or not has_next or not cursor:
                 break
@@ -202,7 +204,7 @@ def main():
     print(f"  Newly added  : {new_added:,}")
     print(f"  Now total    : {len(seen_ids):,} unique tweets")
     print(f"  Returned     : {returned:,} before deduplication")
-    print(f"  Est. cost    : ${returned/1000*rate:.4f}")
+    print(f"  Est. cost    : ${billable/1000*rate:.4f}")
     print(f"  Saved        : {out_path}")
     print("=" * 64)
     print("\nNext: re-run your 2024 network build on the merged file, then re-run")

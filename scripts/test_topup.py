@@ -46,6 +46,11 @@ class TopUpTest(unittest.TestCase):
         merged = next(self.folder.glob("*merged.json"))
         self.assertEqual([t["id"] for t in json.loads(merged.read_text())], ["1", "2", "3"])
 
+    def test_empty_last_page_has_a_minimum_but_no_extra_post(self):
+        self.run_collector(page(["1"], "next"), page([]))
+        self.assertIn("Returned     : 1 before deduplication", self.log.getvalue())
+        self.assertIn("Est. cost    : $0.0006", self.log.getvalue())
+
     def test_repeated_cursor_stops_at_two_pages(self):
         get = self.run_collector(page(["1"], "same"), page(["1"], "same"))
         self.assertEqual(get.call_count, 2)
